@@ -1,0 +1,10 @@
+# allowlist: ignore everything by default, unignore project files
+*
+!.gitignore
+!package.json
+!package-lock.json
+!vite.config.js
+!index.html
+!README.md
+!src/
+!src/**

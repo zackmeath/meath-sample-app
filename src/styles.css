@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: #222; background: #f6f7f9; }
+header { display: flex; gap: 1.5rem; align-items: center; padding: .75rem 1.5rem; background: #1f2937; color: #fff; flex-wrap: wrap; }
+nav { display: flex; gap: 1rem; }
+nav a { color: #cbd5e1; text-decoration: none; }
+nav a.active { color: #fff; font-weight: 600; text-decoration: underline; }
+main { max-width: 640px; margin: 1.5rem auto; padding: 0 1rem; }
+.row { display: flex; gap: .5rem; margin-bottom: 1rem; }
+.row input { flex: 1; }
+.stack { display: flex; flex-direction: column; gap: .75rem; max-width: 420px; }
+.stack label { display: flex; flex-direction: column; gap: .25rem; font-size: .9rem; }
+.stack label.inline { flex-direction: row; align-items: center; gap: .5rem; }
+input, textarea, select, button { font: inherit; padding: .4rem .6rem; }
+button { cursor: pointer; }
+.todos { list-style: none; padding: 0; }
+.todos li { display: flex; align-items: center; gap: .75rem; padding: .5rem; background: #fff; border: 1px solid #e5e7eb; border-radius: 6px; margin-bottom: .4rem; }
+.todos li span { flex: 1; }
+.done { text-decoration: line-through; color: #888; }
+.tag { padding: 1px 6px; border-radius: 8px; background: #e5e7eb; }
+.tag.high { background: #fecaca; }
+.tag.low { background: #d1fae5; }
+.error { color: #b91c1c; }
