@@ -9,7 +9,16 @@ initializeFaro({
     version: '0.1.0',
     environment: import.meta.env.MODE,
   },
-  instrumentations: [...getWebInstrumentations(), new TracingInstrumentation(), new ReplayInstrumentation()],
+  instrumentations: [
+    ...getWebInstrumentations(),
+    new TracingInstrumentation(),
+    new ReplayInstrumentation({
+      // Inputs stay masked (maskAllInputs defaults to true). Visible text is masked
+      // only where tagged with data-faro-mask, so UI copy like button labels is readable.
+      // Any new element that renders user-supplied text must carry this attribute.
+      maskTextSelector: '[data-faro-mask]',
+    }),
+  ],
   ignoreErrors: [
     // Layout quirks — harmless, not real errors
     /^ResizeObserver loop limit exceeded$/,

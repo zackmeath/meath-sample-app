@@ -41,7 +41,7 @@ export default function Todos() {
           <li key={t.id}>
             <input type="checkbox" checked={t.done} onChange={() => updateTodo(t.id, { done: !t.done })} />
             <span className={t.done ? 'done' : ''}>
-              {t.title} <small className={`tag ${t.priority}`}>{t.priority}</small>
+              <span data-faro-mask>{t.title}</span> <small className={`tag ${t.priority}`}>{t.priority}</small>
             </span>
             <Link to={`/todos/${t.id}/edit`}>Edit</Link>
             <button onClick={() => deleteTodo(t.id)}>Delete</button>
